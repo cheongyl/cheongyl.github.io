@@ -1,0 +1,27 @@
+---
+title: "Dr. Cheong Yoon Ling"
+image: profile.jpg
+about:
+  template: jolla
+  links:
+    - icon: globe
+      text: ORCID
+      href: https://orcid.org/0000-0002-2786-7195
+    - icon: mortarboard
+      text: Google Scholar
+      href: https://scholar.google.com/citations?user=5y8f-hwAAAAJ&hl=en&oi=sra
+    - icon: github
+      text: GitHub
+      href: https://github.com/cheongyl
+    - icon: envelope
+      text: Email
+      href: mailto:cheongyl@moh.gov.my
+---
+
+I am a researcher in **gis and spatial epidemiology**, studying infectious disease spatio-temporal epidemiology in dengue, zika, malaria and covid-19.
+
+### Research Interests
+* Geographic Information System (GIS) in health 
+* Health Informatics
+* Spatio-temporal distribution and analysis
+* Vector-Borne Disease

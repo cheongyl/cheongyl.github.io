@@ -1,0 +1,11 @@
+---
+title: "publications"
+format: html
+editor: visual
+---
+
+### Selected Publications
+
+-   **Spatial Distribution and Long-Term Persistence of Wolbachia-Infected Aedes aegypti in the Mentari Court, Malaysia**\
+    *Yoon Ling Cheong*,Wasi A. Nazni,Han Lim Lee,Ahmad NoorAfizah, Ibrahim C. MohdKhairuddin, Ghazali M. R. Kamarul, Nasir M. N. Nizam, Mohd A. K. Arif, Zabari M. NurZatilAqmar, Saidin M. Irwan, Khairuddin Khadijah, Yusof M. Paid, Omar Topek, Asim H. Hasnor, Rahman AbuBakar, Balvinder Singh Gill, Kamaludin Fadzilah, Aris Tahir, Steven P. Sinkins and Ary A. Hoffmann *Insects*, 2023.\
+    [DOI](https://doi.org/10.3390/insects14040373) ---
